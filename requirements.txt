@@ -1,0 +1,9 @@
+flask
+flask-cors
+SpeechRecognition
+pyaudio
+openai-whisper
+sounddevice
+torch
+numpy
+scipy
